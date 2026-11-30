@@ -1,0 +1,1578 @@
+{
+    "products": [
+        {
+            "id": 2529311,
+            "key": "kingkf432c16bbk2",
+            "parent_key": "kingkf426c16bb8",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 2116,
+                "key": "kingston",
+                "name": "Kingston"
+            },
+            "name": "FURY Beast 2x8GB DDR4 PC4-25600 KF432C16BBK2\/16",
+            "full_name": "Kingston FURY Beast 2x8GB DDR4 PC4-25600 KF432C16BBK2\/16",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Kingston FURY Beast 2x8GB DDR4 PC4-25600 KF432C16BBK2\/16",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/kRQfyMcFtWlVFjMxjPbmcYIXlNAVrYvRmTTa_RfvzG0\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMS9m\/NWM1OTE2MDkzMWQ0\/ODUwYzRmNGI5Y2I0\/MzI4YjZhZS5qcGVn"
+            },
+            "description": "16 ГБ, 2 модуля DDR4 DIMM по 8 ГБ, частота 3200 МГц, CL 16T, тайминги 16-18-18, напряжение 1.35 В",
+            "description_list": [
+                "16 ГБ",
+                "2 модуля DDR4 DIMM по 8 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-18-18, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bbk2",
+            "boost": null,
+            "reviews": {
+                "rating": 47,
+                "count": 215,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bbk2\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bbk2\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/kingkf432c16bbk2\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "650.00",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "650.00",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "1138.87",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1138.87",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 56
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bbk2#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/kingkf432c16bbk2\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 20,46 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": true,
+                "discount": 12,
+                "min_prices_median": {
+                    "amount": "742.50",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 2,
+                "min_price": {
+                    "amount": "400.00",
+                    "currency": "BYN"
+                },
+                "max_price": {
+                    "amount": "570.00",
+                    "currency": "BYN"
+                },
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bbk2\/used"
+            },
+            "forum": {
+                "topic_id": 25353345,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25353345",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=kingkf432c16bbk2",
+                "replies_count": 99
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/kingkf432c16bbk2",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "20.46",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 20,46 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 275.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 2676623,
+            "key": "kf436c18bbk232",
+            "parent_key": "kingkf426c16bb8",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 2116,
+                "key": "kingston",
+                "name": "Kingston"
+            },
+            "name": "FURY Beast 2x16GB DDR4 PC4-28800 KF436C18BBK2\/32",
+            "full_name": "Kingston FURY Beast 2x16GB DDR4 PC4-28800 KF436C18BBK2\/32",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Kingston FURY Beast 2x16GB DDR4 PC4-28800 KF436C18BBK2\/32",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/kRQfyMcFtWlVFjMxjPbmcYIXlNAVrYvRmTTa_RfvzG0\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMS9m\/NWM1OTE2MDkzMWQ0\/ODUwYzRmNGI5Y2I0\/MzI4YjZhZS5qcGVn"
+            },
+            "description": "32 ГБ, 2 модуля DDR4 DIMM по 16 ГБ, частота 3600 МГц, CL 18T, тайминги 18-22-22, напряжение 1.35 В",
+            "description_list": [
+                "32 ГБ",
+                "2 модуля DDR4 DIMM по 16 ГБ",
+                "частота 3600 МГц",
+                "CL 18T",
+                "тайминги 18-22-22",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3600 МГц, CL 18T, тайминги 18-22-22, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3600 МГц",
+                "CL 18T",
+                "тайминги 18-22-22",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf436c18bbk232",
+            "boost": null,
+            "reviews": {
+                "rating": 47,
+                "count": 215,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf436c18bbk232\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf436c18bbk232\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/kf436c18bbk232\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "1050.00",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1050.00",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "2229.84",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "2229.84",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 5
+                },
+                "has_promo": false,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf436c18bbk232#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/kf436c18bbk232\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 43,10 ƃ\/мес частями",
+                "available": [
+                    "minipay"
+                ]
+            },
+            "max_installment_terms": null,
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": true,
+                "discount": 19,
+                "min_prices_median": {
+                    "amount": "1295.00",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf436c18bbk232\/used"
+            },
+            "forum": {
+                "topic_id": 25353345,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25353345",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=kf436c18bbk232",
+                "replies_count": 99
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/kf436c18bbk232",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": false
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "43.10",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 43,10 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 255.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 1696431,
+            "key": "f43200c16d16gis",
+            "parent_key": "f43000c16d16gisb",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 1690,
+                "key": "gskill",
+                "name": "G.Skill"
+            },
+            "name": "Aegis 2x8GB DDR4 PC4-25600 F4-3200C16D-16GIS",
+            "full_name": "G.Skill Aegis 2x8GB DDR4 PC4-25600 F4-3200C16D-16GIS",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память G.Skill Aegis 2x8GB DDR4 PC4-25600 F4-3200C16D-16GIS",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/d-TuWON0x0RhBs4jl0k5WceNFv4SY_WBBo-Ao1SiXOc\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAxOS9l\/MGI1YmM2MzY4Njhm\/NzZjMzlhNWJiMTAz\/NDZkZmNhOS5qcGVn"
+            },
+            "description": "16 ГБ, 2 модуля DDR4 DIMM по 8 ГБ, частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "description_list": [
+                "16 ГБ",
+                "2 модуля DDR4 DIMM по 8 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gis",
+            "boost": null,
+            "reviews": {
+                "rating": 45,
+                "count": 120,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gis\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gis\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d16gis\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "510.89",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "510.89",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "754.34",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "754.34",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 49
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gis#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/f43200c16d16gis\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 14,80 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "511.88",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gis\/used"
+            },
+            "forum": {
+                "topic_id": 21512655,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=21512655",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=f43200c16d16gis",
+                "replies_count": 63
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d16gis",
+            "advertise": null,
+            "stickers": [
+                {
+                    "type": "recommended",
+                    "label": "Onlíner рекомендует",
+                    "text": "",
+                    "color": "007ACA",
+                    "bg_color": "CCE8FE",
+                    "colors": {
+                        "light": {
+                            "bg": "CCE8FE",
+                            "text": "007ACA"
+                        },
+                        "dark": {
+                            "bg": "33008BF8",
+                            "text": "FF007ACA"
+                        }
+                    },
+                    "html_url": null
+                }
+            ],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "14.80",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 14,80 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 150.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 2529312,
+            "key": "kingkf432c16bb1k",
+            "parent_key": "kingkf426c16bb8",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 2116,
+                "key": "kingston",
+                "name": "Kingston"
+            },
+            "name": "FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BB1K2\/32",
+            "full_name": "Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BB1K2\/32",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BB1K2\/32",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/kRQfyMcFtWlVFjMxjPbmcYIXlNAVrYvRmTTa_RfvzG0\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMS9m\/NWM1OTE2MDkzMWQ0\/ODUwYzRmNGI5Y2I0\/MzI4YjZhZS5qcGVn"
+            },
+            "description": "32 ГБ, 2 модуля DDR4 DIMM по 16 ГБ, частота 3200 МГц, CL 16T, тайминги 16-18-18, напряжение 1.35 В",
+            "description_list": [
+                "32 ГБ",
+                "2 модуля DDR4 DIMM по 16 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-18-18, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bb1k",
+            "boost": null,
+            "reviews": {
+                "rating": 47,
+                "count": 215,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bb1k\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bb1k\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/kingkf432c16bb1k\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "1251.00",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1251.00",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "2117.87",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "2117.87",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 57
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bb1k#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/kingkf432c16bb1k\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 41,93 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "1250.00",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kingkf432c16bb1k\/used"
+            },
+            "forum": {
+                "topic_id": 25353345,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25353345",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=kingkf432c16bb1k",
+                "replies_count": 99
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/kingkf432c16bb1k",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "41.93",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 41,93 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 145.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 818320,
+            "key": "f43200c16d16gvkb",
+            "parent_key": "f43600c19d16gvrb",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 1690,
+                "key": "gskill",
+                "name": "G.Skill"
+            },
+            "name": "Ripjaws V 2x8GB DDR4 PC4-25600 [F4-3200C16D-16GVKB]",
+            "full_name": "G.Skill Ripjaws V 2x8GB DDR4 PC4-25600 [F4-3200C16D-16GVKB]",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память G.Skill Ripjaws V 2x8GB DDR4 PC4-25600 [F4-3200C16D-16GVKB]",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/ICWAgb8kmF42b2LwcpQ6m0oF9Kr2aqMXEfK5Sudqk-E\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMy9j\/OTE2ZWZhYjVlYjk5\/ODQwM2ZjZDQyMWQx\/YzY0MjQyOC5qcGVn"
+            },
+            "description": "16 ГБ, 2 модуля DDR4 DIMM по 8 ГБ, частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "description_list": [
+                "16 ГБ",
+                "2 модуля DDR4 DIMM по 8 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gvkb",
+            "boost": null,
+            "reviews": {
+                "rating": 43,
+                "count": 118,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gvkb\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gvkb\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d16gvkb\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "495.02",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "495.02",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "877.65",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "877.65",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 55
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gvkb#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/f43200c16d16gvkb\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 14,51 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "517.01",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 1,
+                "min_price": {
+                    "amount": "440.00",
+                    "currency": "BYN"
+                },
+                "max_price": {
+                    "amount": "440.00",
+                    "currency": "BYN"
+                },
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d16gvkb\/used"
+            },
+            "forum": {
+                "topic_id": 22539440,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=22539440",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=f43200c16d16gvkb",
+                "replies_count": 13
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d16gvkb",
+            "advertise": null,
+            "stickers": [
+                {
+                    "type": "customers_choice",
+                    "label": "Выбор покупателей",
+                    "text": "Товар входит в топ-5 по заказам покупателей в разделе",
+                    "color": "04710A",
+                    "bg_color": "D6F1D7",
+                    "colors": {
+                        "light": {
+                            "bg": "D6F1D7",
+                            "text": "04710A"
+                        },
+                        "dark": {
+                            "bg": "3334B735",
+                            "text": "FF04710A"
+                        }
+                    },
+                    "html_url": null
+                }
+            ],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "14.51",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 14,51 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 137.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 1693887,
+            "key": "f43200c16d32gis",
+            "parent_key": "f43000c16d16gisb",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 1690,
+                "key": "gskill",
+                "name": "G.Skill"
+            },
+            "name": "Aegis 2x16GB DDR4 PC4-25600 F4-3200C16D-32GIS",
+            "full_name": "G.Skill Aegis 2x16GB DDR4 PC4-25600 F4-3200C16D-32GIS",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память G.Skill Aegis 2x16GB DDR4 PC4-25600 F4-3200C16D-32GIS",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/3qBdmQZijsz8EmKrEFWqZpaHs6_AhHoWoIBfsNtX7po\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyNC84\/ZGYzMGJjY2NiMjdh\/YWE1MGZmMjU2YjUw\/YTA4OGE0Yy5qcGc"
+            },
+            "description": "32 ГБ, 2 модуля DDR4 DIMM по 16 ГБ, частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "description_list": [
+                "32 ГБ",
+                "2 модуля DDR4 DIMM по 16 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-18-18-38, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-18-18-38",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d32gis",
+            "boost": null,
+            "reviews": {
+                "rating": 45,
+                "count": 120,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d32gis\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d32gis\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d32gis\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "964.16",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "964.16",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "1485.75",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1485.75",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 55
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d32gis#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/f43200c16d32gis\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 27,78 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "911.79",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/gskill\/f43200c16d32gis\/used"
+            },
+            "forum": {
+                "topic_id": 21512655,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=21512655",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=f43200c16d32gis",
+                "replies_count": 63
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/f43200c16d32gis",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "27.78",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 27,78 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 95.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 5411365,
+            "key": "fort4383826",
+            "parent_key": "fort1190680",
+            "schema": {
+                "id": 84,
+                "key": "desktoppc",
+                "name": "Компьютеры"
+            },
+            "manufacturer": {
+                "id": 33625,
+                "key": "fortpc",
+                "name": "Fort"
+            },
+            "name": "Ember 4383826",
+            "full_name": "Fort Ember 4383826",
+            "name_prefix": "Компьютер",
+            "extended_name": "Компьютер Fort Ember 4383826",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/nHsleWoCvek52LIwS95ckxnadrKP4RSPlQc3ykIeBIM\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyNi9l\/Y2Y1NTg3MjdjNjZk\/ZDE0YTQzYmRhOTQ1\/OTg5N2RhNy5qcGc"
+            },
+            "description": "домашний\/игровой (геймерский), Intel Core i5 12400F, 16 ГБ DDR4, SSD 512 ГБ, графика: NVIDIA GeForce RTX 5050 8 ГБ, БП 700 Вт, Windows 11 Pro",
+            "description_list": [
+                "домашний\/игровой (геймерский)",
+                "Intel Core i5 12400F",
+                "16 ГБ DDR4",
+                "SSD 512 ГБ",
+                "графика: NVIDIA GeForce RTX 5050 8 ГБ",
+                "БП 700 Вт",
+                "Windows 11 Pro"
+            ],
+            "micro_description": "Intel Core i5 12400F, 16 ГБ, SSD 512 ГБ, графика: NVIDIA GeForce RTX 5050, корпус черный, Windows 11 Pro",
+            "micro_description_list": [
+                "Intel Core i5 12400F",
+                "16 ГБ",
+                "SSD 512 ГБ",
+                "графика: NVIDIA GeForce RTX 5050",
+                "корпус черный",
+                "Windows 11 Pro"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/desktoppc\/fortpc\/fort4383826",
+            "boost": null,
+            "reviews": {
+                "rating": 0,
+                "count": 0,
+                "html_url": "https:\/\/catalog.onliner.by\/desktoppc\/fortpc\/fort4383826\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/desktoppc\/fortpc\/fort4383826\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/fort4383826\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "4023.68",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "4023.68",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "4438.51",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "4438.51",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 8
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/desktoppc\/fortpc\/fort4383826#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/fort4383826\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 116,16 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "3874.58",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/desktoppc\/fortpc\/fort4383826\/used"
+            },
+            "forum": {
+                "topic_id": null,
+                "topic_url": null,
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=330&device=fort4383826",
+                "replies_count": 0
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/fort4383826",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "116.16",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 116,16 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 93.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "keywords"
+            ]
+        },
+        {
+            "id": 2633589,
+            "key": "kf432c16bbk232",
+            "parent_key": "kingkf426c16bb8",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 2116,
+                "key": "kingston",
+                "name": "Kingston"
+            },
+            "name": "FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BBK2\/32",
+            "full_name": "Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BBK2\/32",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BBK2\/32",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/kRQfyMcFtWlVFjMxjPbmcYIXlNAVrYvRmTTa_RfvzG0\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMS9m\/NWM1OTE2MDkzMWQ0\/ODUwYzRmNGI5Y2I0\/MzI4YjZhZS5qcGVn"
+            },
+            "description": "32 ГБ, 2 модуля DDR4 DIMM по 16 ГБ, частота 3200 МГц, CL 16T, тайминги 16-20-20, напряжение 1.35 В",
+            "description_list": [
+                "32 ГБ",
+                "2 модуля DDR4 DIMM по 16 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-20-20, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bbk232",
+            "boost": null,
+            "reviews": {
+                "rating": 47,
+                "count": 215,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bbk232\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bbk232\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/kf432c16bbk232\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "1050.00",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1050.00",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "2285.74",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "2285.74",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 53
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bbk232#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/kf432c16bbk232\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 42,25 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": true,
+                "discount": 13,
+                "min_prices_median": {
+                    "amount": "1200.00",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bbk232\/used"
+            },
+            "forum": {
+                "topic_id": 25353345,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25353345",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=kf432c16bbk232",
+                "replies_count": 99
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/kf432c16bbk232",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "42.25",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 42,25 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 82.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 2632992,
+            "key": "kf432c16bb16",
+            "parent_key": "kingkf426c16bb8",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 2116,
+                "key": "kingston",
+                "name": "Kingston"
+            },
+            "name": "FURY Beast 16GB DDR4 PC4-25600 KF432C16BB\/16",
+            "full_name": "Kingston FURY Beast 16GB DDR4 PC4-25600 KF432C16BB\/16",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Kingston FURY Beast 16GB DDR4 PC4-25600 KF432C16BB\/16",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/_FLzxR9nuA9S1UfOxBLjmTLqrCMDlXrlV1xxHVGCV6U\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMS8x\/ZjE4YzE1ZmFkMDI1\/ZDNmZjQyODQzZDE0\/OWU4NDBkMy5qcGVn"
+            },
+            "description": "16 ГБ, 1 модуль DDR4 DIMM, частота 3200 МГц, CL 16T, тайминги 16-20-20, напряжение 1.35 В",
+            "description_list": [
+                "16 ГБ",
+                "1 модуль DDR4 DIMM",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-20-20, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bb16",
+            "boost": null,
+            "reviews": {
+                "rating": 47,
+                "count": 215,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bb16\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bb16\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/kf432c16bb16\/reviews"
+            },
+            "review_url": null,
+            "color_code": "000000",
+            "prices": {
+                "price_min": {
+                    "amount": "614.55",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "614.55",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "1112.50",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1112.50",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 57
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bb16#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/kf432c16bb16\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 19,85 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": true,
+                "discount": 11,
+                "min_prices_median": {
+                    "amount": "691.64",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 0,
+                "min_price": null,
+                "max_price": null,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/kingston\/kf432c16bb16\/used"
+            },
+            "forum": {
+                "topic_id": 25353345,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25353345",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=kf432c16bb16",
+                "replies_count": 99
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/kf432c16bb16",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "19.85",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 19,85 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 81.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        },
+        {
+            "id": 3554780,
+            "key": "ntswd4p32dp32w",
+            "parent_key": "ntswd4p32dp16k",
+            "schema": {
+                "id": 91,
+                "key": "dram",
+                "name": "Оперативная память"
+            },
+            "manufacturer": {
+                "id": 19840,
+                "key": "netac",
+                "name": "Netac"
+            },
+            "name": "Shadow II White 2x16ГБ DDR4 3200 МГц NTSWD4P32DP-32W",
+            "full_name": "Netac Shadow II White 2x16ГБ DDR4 3200 МГц NTSWD4P32DP-32W",
+            "name_prefix": "Оперативная память",
+            "extended_name": "Оперативная память Netac Shadow II White 2x16ГБ DDR4 3200 МГц NTSWD4P32DP-32W",
+            "status": "active",
+            "images": {
+                "header": "https:\/\/imgproxy.onliner.by\/hLdIMaLLSQvBPQZAEHcE40qgpvv3FXcy959tca5LLQ4\/w:170\/h:250\/z:2\/f:jpg\/aHR0cHM6Ly9jb250\/ZW50Lm9ubGluZXIu\/YnkvY2F0YWxvZy9k\/ZXZpY2UvMjAyMi80\/OTQ4MTE5ZWIyOGI2\/NTk3ZmJmYzU3ODcz\/NDg0ZGZlZC5qcGVn"
+            },
+            "description": "32 ГБ, 2 модуля DDR4 DIMM по 16 ГБ, частота 3200 МГц, CL 16T, тайминги 16-20-20-40, напряжение 1.35 В",
+            "description_list": [
+                "32 ГБ",
+                "2 модуля DDR4 DIMM по 16 ГБ",
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20-40",
+                "напряжение 1.35 В"
+            ],
+            "micro_description": "частота 3200 МГц, CL 16T, тайминги 16-20-20-40, напряжение 1.35 В",
+            "micro_description_list": [
+                "частота 3200 МГц",
+                "CL 16T",
+                "тайминги 16-20-20-40",
+                "напряжение 1.35 В"
+            ],
+            "html_url": "https:\/\/catalog.onliner.by\/dram\/netac\/ntswd4p32dp32w",
+            "boost": null,
+            "reviews": {
+                "rating": 46,
+                "count": 24,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/netac\/ntswd4p32dp32w\/reviews",
+                "create_url": "https:\/\/catalog.onliner.by\/dram\/netac\/ntswd4p32dp32w\/reviews\/create",
+                "url": "https:\/\/catalog.api.onliner.by\/products\/ntswd4p32dp32w\/reviews"
+            },
+            "review_url": null,
+            "color_code": "ffffff",
+            "prices": {
+                "price_min": {
+                    "amount": "960.35",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "960.35",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "price_max": {
+                    "amount": "1451.42",
+                    "currency": "BYN",
+                    "converted": {
+                        "BYN": {
+                            "amount": "1451.42",
+                            "currency": "BYN"
+                        }
+                    }
+                },
+                "offers": {
+                    "count": 50
+                },
+                "has_promo": true,
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/netac\/ntswd4p32dp32w#prices",
+                "url": "https:\/\/shop.api.onliner.by\/products\/ntswd4p32dp32w\/positions"
+            },
+            "payment_plans": {
+                "summary": "от 27,67 ƃ\/мес частями",
+                "available": [
+                    "minipay",
+                    "halva"
+                ]
+            },
+            "max_installment_terms": {
+                "all": {
+                    "term": 5,
+                    "label": "Рассрочка до 5 месяцев"
+                }
+            },
+            "max_cobrand_cashback": {
+                "percentage": 5,
+                "label": "5% на «Клевер»"
+            },
+            "sale": {
+                "is_on_sale": false,
+                "discount": 0,
+                "min_prices_median": {
+                    "amount": "879.23",
+                    "currency": "BYN"
+                },
+                "subscribed": false,
+                "can_be_subscribed": true
+            },
+            "second": {
+                "offers_count": 1,
+                "min_price": {
+                    "amount": "750.00",
+                    "currency": "BYN"
+                },
+                "max_price": {
+                    "amount": "750.00",
+                    "currency": "BYN"
+                },
+                "html_url": "https:\/\/catalog.onliner.by\/dram\/netac\/ntswd4p32dp32w\/used"
+            },
+            "forum": {
+                "topic_id": 25435890,
+                "topic_url": "https:\/\/forum.onliner.by\/viewtopic.php?t=25435890",
+                "post_url": "https:\/\/forum.onliner.by\/posting.php?mode=newtopic&f=335&device=ntswd4p32dp32w",
+                "replies_count": 7
+            },
+            "url": "https:\/\/catalog.api.onliner.by\/products\/ntswd4p32dp32w",
+            "advertise": null,
+            "stickers": [],
+            "prime_info": {
+                "available": true
+            },
+            "in_bookmarks": false,
+            "credits": [],
+            "by_parts_info": {
+                "max_term": 48,
+                "monthly_payment": {
+                    "amount": "27.67",
+                    "currency": "BYN"
+                },
+                "installment": {
+                    "periods": []
+                },
+                "summary": {
+                    "credit": "кредит от 27,67 ƃ\/мес.",
+                    "installment": null
+                }
+            },
+            "explain": {
+                "total": 0.67,
+                "typo": 1,
+                "stock_status:desc": 2.0,
+                "rating:desc": 80.0,
+                "proximity": 1,
+                "exactness": 0.33
+            },
+            "matches": [
+                "description",
+                "title"
+            ]
+        }
+    ],
+    "total": 95859,
+    "page": {
+        "limit": 10,
+        "items": 10,
+        "next_items": 10,
+        "current": 1,
+        "last": 100
+    },
+    "meta": {
+        "html_url": "https:\/\/catalog.onliner.by\/search?q=ddr4"
+    }
+}

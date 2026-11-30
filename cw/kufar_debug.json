@@ -1,0 +1,1080 @@
+{
+  "ads": [
+    {
+      "account_id": "Oy6fsjEHBZd6ImN0TDMfH6s",
+      "account_parameters": [
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "Егор",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1097675965,
+      "ad_link": "https://www.kufar.by/item/1097675965",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Ленинский",
+          "p": "area",
+          "v": "27",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Оперативная память",
+          "p": "computers_component_type",
+          "v": "9",
+          "pu": "cct"
+        },
+        {
+          "pl": "Производитель",
+          "vl": "Kingston",
+          "p": "computers_component_brand",
+          "v": "45",
+          "pu": "ccbr"
+        },
+        {
+          "pl": "Тип памяти",
+          "vl": "DDR4 DIMM",
+          "p": "computers_component_ram_type",
+          "v": "12",
+          "pu": "ccrt"
+        },
+        {
+          "pl": "Частота",
+          "vl": "от 3000 МГц",
+          "p": "computers_component_frequency",
+          "v": "2",
+          "pu": "ccfr"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Б/у",
+          "p": "condition",
+          "v": "1",
+          "pu": "cnd"
+        },
+        {
+          "pl": "Товары с Куфар Доставкой",
+          "vl": "-",
+          "p": "delivery_enabled",
+          "v": false,
+          "pu": "dle"
+        },
+        {
+          "pl": "Товары с Куфар Оплатой",
+          "vl": "-",
+          "p": "safedeal_enabled",
+          "v": false,
+          "pu": "sde"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "249460",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "227583",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "750000",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "20462731",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": false,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/216fbbb8-4495-45b2-a7c4-ae3c8c7106dd.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/b63268df-afda-47ca-a111-0b08dcdaa095.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/9ee4a944-5edb-4bbb-b103-ea4ef2ad7d8d.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/194f5c6b-37e9-412a-b4df-0621aafb27bf.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/67ff7704-6630-4e93-846a-2c8ebc231684.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/f0b01862-0310-4f5b-a6aa-eb247e83d5a6.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/e80b5ce0-6f80-485d-a63f-9225b09fd252.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/3e4065f6-6060-4cdc-9a1a-486ed426054e.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/0ac60b7c-1a6e-4d87-ab74-09c79597c4b6.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1097675965,
+      "list_time": "2026-11-28T14:29:11Z",
+      "message_id": "adid1097675965",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": true,
+      "price_byn": "750000",
+      "price_usd": "249460",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "Оперативная память Kingston FURY Beast 4x32GB DDR4",
+      "travel": null,
+      "type": "sell"
+    },
+    {
+      "account_id": "O_V-rvi90K1Mwy0pUp78pgA",
+      "account_parameters": [
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "Евгений",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1091926005,
+      "ad_link": "https://www.kufar.by/item/1091926005",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Витебская область",
+          "p": "region",
+          "v": 6,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Новополоцк",
+          "p": "area",
+          "v": "46",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Оперативная память",
+          "p": "computers_component_type",
+          "v": "9",
+          "pu": "cct"
+        },
+        {
+          "pl": "Общий  объем",
+          "vl": "64 ГБ",
+          "p": "computers_desktop_ram",
+          "v": "22",
+          "pu": "cdr"
+        },
+        {
+          "pl": "Производитель",
+          "vl": "Crucial",
+          "p": "computers_component_brand",
+          "v": "20",
+          "pu": "ccbr"
+        },
+        {
+          "pl": "Тип памяти",
+          "vl": "DDR4 DIMM",
+          "p": "computers_component_ram_type",
+          "v": "12",
+          "pu": "ccrt"
+        },
+        {
+          "pl": "Частота",
+          "vl": "от 3000 МГц",
+          "p": "computers_component_frequency",
+          "v": "2",
+          "pu": "ccfr"
+        },
+        {
+          "pl": "Наличие радиатора",
+          "vl": "Да",
+          "p": "computers_component_radiator",
+          "v": true,
+          "pu": "cmpcr"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Б/у",
+          "p": "condition",
+          "v": "1",
+          "pu": "cnd"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "149676",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "136550",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "450000",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "12277638",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": false,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/ec692ab8-3b79-4b27-b490-311b09162973.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/4baf0acd-2512-4519-93b3-c1f989228d47.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/194b684a-b926-44c3-bd44-2e5f7d09cc96.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/d5c51442-c4f6-4444-96f7-f1b30050594c.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1091926005,
+      "list_time": "2026-10-28T10:04:07Z",
+      "message_id": "adid1091926005",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": false,
+      "price_byn": "450000",
+      "price_usd": "149676",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "ddr4 4*32 128gb, Kingston, Crucial 3200",
+      "travel": null,
+      "type": "sell"
+    },
+    {
+      "account_id": "O4Lfh-Kt3yz1AuxLC2UJHn8",
+      "account_parameters": [
+        {
+          "pl": "УНП",
+          "vl": "",
+          "p": "vat_number",
+          "v": "193836004",
+          "pu": "vn"
+        },
+        {
+          "pl": "Контактное лицо",
+          "vl": "",
+          "p": "contact_person",
+          "v": "ООО Медиастор",
+          "pu": "cp"
+        },
+        {
+          "pl": "Адрес торговой точки",
+          "vl": "",
+          "p": "shop_address",
+          "v": "г. Минск, пр-кт Дзержинского, 20, офис 209, 209",
+          "pu": "sa"
+        },
+        {
+          "pl": "Юридический адрес/Адрес регистрации",
+          "vl": "",
+          "p": "company_address",
+          "v": "220089, г. Минск, пр. Дзержинского, 20, оф. 209",
+          "pu": "ca"
+        },
+        {
+          "pl": "Ссылка на интернет-магазин",
+          "vl": "",
+          "p": "web_shop_link",
+          "v": "https://tigshop.by/",
+          "pu": "wsl"
+        },
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "ООО Медиастор",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1035497510,
+      "ad_link": "https://www.kufar.by/item/1035497510",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Оперативная память",
+          "p": "computers_component_type",
+          "v": "9",
+          "pu": "cct"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Новое",
+          "p": "condition",
+          "v": "2",
+          "pu": "cnd"
+        },
+        {
+          "pl": "Гарантийный срок",
+          "vl": "",
+          "p": "shop_guarantee",
+          "v": "1 год",
+          "pu": "sg"
+        },
+        {
+          "pl": "Компания",
+          "vl": "",
+          "p": "trademark",
+          "v": "Tigshop.by",
+          "pu": "trd"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "115820",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "105663",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "348213",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "9500518",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": true,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/cada9010-631b-4fcf-9555-b883f51759d9.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/c79e0046-3e6a-4712-a2ef-943ae7071b93.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/412de704-8992-414b-8bfd-c6d2b0a55a6a.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/e7cc1893-23b8-4d34-bcf9-7f5286159a99.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/f3c50cd8-96ef-45a3-816f-2ca61f3e5251.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1035497510,
+      "list_time": "2026-10-25T13:42:00Z",
+      "message_id": "adid1035497510",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": false,
+      "price_byn": "348213",
+      "price_usd": "115820",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "Оперативная память Kingston FURY Beast RGB 2x32ГБ DDR4 3200 МГц KF432C16BB2AK2/64",
+      "travel": null,
+      "type": "sell"
+    },
+    {
+      "account_id": "O1TxPTfIFQZpfU61wvuP1NI",
+      "account_parameters": [
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "Дмитрий",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1085518757,
+      "ad_link": "https://www.kufar.by/item/1085518757",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Могилевская область",
+          "p": "region",
+          "v": 4,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Могилев",
+          "p": "area",
+          "v": "13",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Процессоры",
+          "p": "computers_component_type",
+          "v": "10",
+          "pu": "cct"
+        },
+        {
+          "pl": "Производитель",
+          "vl": "AMD",
+          "p": "computers_component_brand",
+          "v": "9",
+          "pu": "ccbr"
+        },
+        {
+          "pl": "Сокет",
+          "vl": "AM4",
+          "p": "computers_component_socket",
+          "v": "6",
+          "pu": "ccsct"
+        },
+        {
+          "pl": "Модель",
+          "vl": "AMD Ryzen 9",
+          "p": "computers_component_cpu_model",
+          "v": "25",
+          "pu": "cpum"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Б/у",
+          "p": "condition",
+          "v": "1",
+          "pu": "cnd"
+        },
+        {
+          "pl": "Товары с Куфар Доставкой",
+          "vl": "-",
+          "p": "delivery_enabled",
+          "v": false,
+          "pu": "dle"
+        },
+        {
+          "pl": "Товары с Куфар Оплатой",
+          "vl": "-",
+          "p": "safedeal_enabled",
+          "v": false,
+          "pu": "sde"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "99784",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "91033",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "300000",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "8185092",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": false,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/50d2b9bb-d803-4f77-9caa-0575505d869b.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/a9f72208-3a55-4d0d-9ac9-45fb0f164e3e.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/5012843b-8c07-4552-8c6d-9089d8180a19.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/f624fd0c-c050-4693-b399-4d7391d57eee.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/4ced3f3a-52d7-4d32-a509-dcb89a4c5328.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1085518757,
+      "list_time": "2026-10-02T00:28:37Z",
+      "message_id": "adid1085518757",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": true,
+      "price_byn": "300000",
+      "price_usd": "99784",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "Комплект R9 5950X+32 DDR4 3800ггц+охлаждение+мать",
+      "travel": null,
+      "type": "sell"
+    },
+    {
+      "account_id": "O6-ukaTd9Ip5cPSAxrwNE1s",
+      "account_parameters": [
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "Валерий",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1089597793,
+      "ad_link": "https://www.kufar.by/item/1089597793",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Московский",
+          "p": "area",
+          "v": "29",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Прочие компьютерные комплектующие",
+          "p": "computers_component_type",
+          "v": "21",
+          "pu": "cct"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Б/у",
+          "p": "condition",
+          "v": "1",
+          "pu": "cnd"
+        },
+        {
+          "pl": "Товары с Куфар Доставкой",
+          "vl": "Да",
+          "p": "delivery_enabled",
+          "v": true,
+          "pu": "dle"
+        },
+        {
+          "pl": "Товары с Куфар Оплатой",
+          "vl": "-",
+          "p": "safedeal_enabled",
+          "v": false,
+          "pu": "sde"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "91468",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "83447",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "275000",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "7503001",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": false,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/7f1117b2-298c-451c-918a-ee64948e9556.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/eb9df9b7-f8f7-4a8e-9d5a-442b4084a74d.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1089597793,
+      "list_time": "2026-10-16T06:06:17Z",
+      "message_id": "adid1089597793",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": true,
+      "price_byn": "275000",
+      "price_usd": "91468",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "R5900x + 64 gb ddr4 3200 mhz (4x16) + MSI MPG b550",
+      "travel": null,
+      "type": "sell"
+    },
+    {
+      "account_id": "O-I4zPa734LZNZBS04tVaYc",
+      "account_parameters": [
+        {
+          "pl": "Имя",
+          "vl": "",
+          "p": "name",
+          "v": "Артур",
+          "pu": "nme"
+        }
+      ],
+      "ad_id": 1096181148,
+      "ad_link": "https://www.kufar.by/item/1096181148",
+      "ad_parameters": [
+        {
+          "pl": "Подкатегория",
+          "vl": "Комплектующие",
+          "p": "category",
+          "v": 16010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Гомельская область",
+          "p": "region",
+          "v": 2,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Гомель",
+          "p": "area",
+          "v": "5",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        },
+        {
+          "pl": "Тип",
+          "vl": "Оперативная память",
+          "p": "computers_component_type",
+          "v": "9",
+          "pu": "cct"
+        },
+        {
+          "pl": "Общий  объем",
+          "vl": "64 ГБ",
+          "p": "computers_desktop_ram",
+          "v": "22",
+          "pu": "cdr"
+        },
+        {
+          "pl": "Производитель",
+          "vl": "Kingston",
+          "p": "computers_component_brand",
+          "v": "45",
+          "pu": "ccbr"
+        },
+        {
+          "pl": "Тип памяти",
+          "vl": "DDR4 DIMM",
+          "p": "computers_component_ram_type",
+          "v": "12",
+          "pu": "ccrt"
+        },
+        {
+          "pl": "Частота",
+          "vl": "от 3600 МГц",
+          "p": "computers_component_frequency",
+          "v": "3",
+          "pu": "ccfr"
+        },
+        {
+          "pl": "Наличие радиатора",
+          "vl": "Да",
+          "p": "computers_component_radiator",
+          "v": true,
+          "pu": "cmpcr"
+        },
+        {
+          "pl": "Состояние",
+          "vl": "Б/у",
+          "p": "condition",
+          "v": "1",
+          "pu": "cnd"
+        },
+        {
+          "pl": "Товары с Куфар Доставкой",
+          "vl": "Да",
+          "p": "delivery_enabled",
+          "v": true,
+          "pu": "dle"
+        },
+        {
+          "pl": "Товары с Куфар Оплатой",
+          "vl": "Да",
+          "p": "safedeal_enabled",
+          "v": true,
+          "pu": "sde"
+        }
+      ],
+      "body": null,
+      "body_short": null,
+      "calculator": [
+        {
+          "currency": "USD",
+          "price": "89805",
+          "price_per_meter": null
+        },
+        {
+          "currency": "EUR",
+          "price": "81930",
+          "price_per_meter": null
+        },
+        {
+          "currency": "BYN",
+          "price": "270000",
+          "price_per_meter": null
+        },
+        {
+          "currency": "RUB",
+          "price": "7366583",
+          "price_per_meter": null
+        }
+      ],
+      "category": "16010",
+      "company_ad": false,
+      "currency": "BYR",
+      "feedback_info": null,
+      "images": [
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/598cc64a-cd3c-4230-b19d-7be197170686.jpg",
+          "yams_storage": false
+        },
+        {
+          "id": "0000",
+          "media_storage": "rms",
+          "path": "adim1/8fb68c6b-258b-46f2-b883-924b175493e7.jpg",
+          "yams_storage": false
+        }
+      ],
+      "is_mine": false,
+      "list_id": 1096181148,
+      "list_time": "2026-11-20T20:00:56Z",
+      "message_id": "adid1096181148",
+      "paid_services": {
+        "halva": false,
+        "highlight": false,
+        "polepos": false,
+        "ribbons": null
+      },
+      "phone_hidden": true,
+      "price_byn": "270000",
+      "price_usd": "89805",
+      "remuneration_type": "1",
+      "show_parameters": {
+        "show_call": false,
+        "show_chat": false,
+        "show_import_link": false,
+        "show_web_shop_link": false
+      },
+      "subject": "Оперативная память Kingston Fury Renegade RGB DDR4",
+      "travel": null,
+      "type": "sell"
+    }
+  ],
+  "page_type": "search_page",
+  "pagination": {
+    "pages": [
+      {
+        "label": "self",
+        "num": 1,
+        "token": null
+      },
+      {
+        "label": "next",
+        "num": 2,
+        "token": "eyJ0IjoiYWJzIiwiZiI6dHJ1ZSwicCI6MiwicGl0IjoiMjk5MzM4OTUifQ=="
+      },
+      {
+        "label": "",
+        "num": 3,
+        "token": "eyJ0IjoiYWJzIiwiZiI6dHJ1ZSwicCI6MywicGl0IjoiMjk5MzM4OTUifQ=="
+      },
+      {
+        "label": "",
+        "num": 4,
+        "token": "eyJ0IjoiYWJzIiwiZiI6dHJ1ZSwicCI6NCwicGl0IjoiMjk5MzM4OTUifQ=="
+      },
+      {
+        "label": "",
+        "num": 5,
+        "token": "eyJ0IjoiYWJzIiwiZiI6dHJ1ZSwicCI6NSwicGl0IjoiMjk5MzM4OTUifQ=="
+      }
+    ]
+  },
+  "total": 2552
+}
