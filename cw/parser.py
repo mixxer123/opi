@@ -12,6 +12,7 @@ params = {
     'query': 'ddr4',
 }
 
+# фильтруем по регулярке
 def get_total_gb(name: str):
     match = re.search(r'(?:(\d+)\s*[xх*]\s*)?(\d+)\s*(?:GB|ГБ)\b', name, re.IGNORECASE)
     if match:
@@ -20,7 +21,7 @@ def get_total_gb(name: str):
         return multiplier * gb
     return None
 
-
+# поднимаем сессию
 with requests.Session() as session:
     session.headers.update(headers)
 
@@ -51,7 +52,11 @@ with requests.Session() as session:
         ram_list.sort(key=lambda item: item['price_per_gb'])
 
         for item in ram_list:
-            print(f"{item['price_per_gb']:.2f} BYN/ГБ | {item['name']} - {item['price']:.2f} BYN ({item['gb']} ГБ)")
+            print(
+                f"{item['price_per_gb']:>6.2f} BYN/ГБ | "
+                f"{item['name'][:55]:<55} | "
+                f"{item['price']:>8.2f} BYN ({item['gb']:>2} ГБ)"
+            )
     else:
         print("Ошибка: ", response.status_code)
         print(response.text[:300])

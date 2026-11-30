@@ -33,6 +33,7 @@ def get_total_gb(title: str):
 all_ram = []
 page = 1
 
+# поднимаем сессию
 with requests.Session() as session:
     session.headers.update(headers)
 
@@ -62,7 +63,7 @@ with requests.Session() as session:
                 price = int(raw_price) / 100
                 price_per_gb = price / total_gb
 
-                if price_per_gb >= 3.0: # такого не бывает!!
+                if price_per_gb >= 3.0: # "такого не бывает!!"
                     all_ram.append({
                         'title': title,
                         'price': price,
@@ -87,4 +88,4 @@ all_ram.sort(key=lambda item: item['price_per_gb'])
 
 print(f"Отобрано предложений ОЗУ: {len(all_ram)}\nТоп-30 по цене за 1 ГБ:")
 for item in all_ram[:30]:
-    print(f"{item['price_per_gb']:.2f} BYN/ГБ | {item['price']:.2f} BYN ({item['gb']} ГБ) | {item['title']} -> {item['link']}")
+    print(f"{item['price_per_gb']:.2f} BYN/ГБ | {f"{item['price']:.2f} BYN ({item['gb']} ГБ)":<20} | {item['title']} -> {item['link']}")
