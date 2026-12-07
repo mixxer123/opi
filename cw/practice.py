@@ -50,8 +50,8 @@ while has_next:
         print(response.text[:300])
         break
 
-top_3 = sorted(authors_qbt.items(), key=lambda item: item[1], reverse=True)[:3]
+top3 = sorted(authors_qbt.items(), key=lambda item: item[1], reverse=True)[:3]
 
 print("Топ-3 самых цитируемых авторов:")
-for author, count in top_3:
+for author, count in top3:
     print(f"{author}: {count}")
