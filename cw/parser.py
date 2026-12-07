@@ -14,7 +14,7 @@ max_page = 100
 
 # фильтруем по регулярке
 def get_total_gb(name: str):
-    match = re.search(r'(?:(\d+)\s*[xх*]\s*)?(\d+)\s*(?:GB|ГБ)\b', name, re.IGNORECASE)
+    match = re.search(r'(?:(\d+)\s*[xх*]\s*)?(\d+)\s*(?:GB|ГБ)\s*DDR4\b', name, re.IGNORECASE)
     if match:
         multiplier = int(match.group(1)) if match.group(1) else 1
         gb = int(match.group(2))
